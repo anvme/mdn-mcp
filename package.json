@@ -1,0 +1,54 @@
+{
+  "name": "mdn-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for MDN Web Docs — search documentation, fetch pages, check browser compatibility, browse features, CSS definitions, and HTTP reference.",
+  "type": "module",
+  "bin": {
+    "mdn-mcp": "./index.js"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./helpers": "./lib/helpers.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "mdn",
+    "web-docs",
+    "browser-compatibility",
+    "model-context-protocol",
+    "claude",
+    "copilot"
+  ],
+  "author": "anvme",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anvme/mdn-mcp.git"
+  },
+  "homepage": "https://github.com/anvme/mdn-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/anvme/mdn-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@mdn/browser-compat-data": "^7.3.0",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "axios": "^1.9.0",
+    "mdn-data": "^2.27.0",
+    "zod": "^3.25.0"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ]
+}
